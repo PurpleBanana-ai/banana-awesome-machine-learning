@@ -2,6 +2,7 @@ The following is a list of free or paid online courses on machine learning, stat
 
 ## Machine-Learning / Data Mining
 
+* [Machine Learning 101](https://machinelearning101.com) - Interactive, browser-based platform for learning core ML algorithms through hands-on visualizations - free
 * [System Designer - ML Systems](https://systemdesigner.net/ml-systems) - Interactive learning platform for ML systems and MLOps with 28 lessons on training pipelines, model serving, feature stores, and monitoring. Includes AI tutor, whiteboards, quizzes, and hands-on projects - free
 * [System Designer - GenAI](https://systemdesigner.net/genai) - Interactive learning platform for GenAI and LLMs with 32 lessons on RAG systems, vector databases, agentic AI, and deployment. Includes AI tutor, whiteboards, quizzes, and projects - free
 * [Artificial Intelligence (Columbia University)](https://www.edx.org/course/artificial-intelligence-ai-columbiax-csmm-101x-0) - free
@@ -72,3 +73,6 @@ The following is a list of free or paid online courses on machine learning, stat
 * [LLM Evaluation with Opik](https://www.comet.com/site/llm-course/) - free Hands-on labs
 * [Advanced Machine Learning](https://www.trainindata.com/p/advanced-machine-learning) - $ intermediate and advanced courses
 * [IIT Bombay e-Postgraduate Diploma in Artificial Intelligence and Data Science](https://www.mygreatlearning.com/iit-bombay-pg-diploma-ai-data-science) - Online postgraduate diploma covering artificial intelligence, machine learning and data science - $
+* [PixelBank](https://pixelbank.dev/learn) - free and $ Interactive courses (ML, computer vision, 3D vision, LLMs, GPU programming) with 1,100+ coding problems for implementing algorithms from scratch
+* [TensorTonic](https://www.tensortonic.com) - free and $ Hands-on platform for implementing ML algorithms, research papers and CUDA/Triton kernels from scratch, with 1,400+ coding problems tested in the browser
+* [insideout](https://insideout.sh) - free and $ Interactive lessons on machine learning, neural networks, transformers, evaluation, retrieval and agents, with every step of each worked example written out
