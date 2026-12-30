@@ -5,6 +5,8 @@ Blogs/Podcasts
 * [LightTag's Labeled Data Blog](https://lighttag.io/blog)
 * [Freecodecamp articles](https://www.freecodecamp.org/news/tag/machine-learning/)
 * [Fennel Blog](https://fennel.ai/blog/)
+* [Paper Notes](https://en.papernotes.org/) - Structured reading notes on top-tier AI and machine learning conference papers (CVPR, NeurIPS, ICML, ICLR, ACL, ICCV, AAAI).
+* [PastAGI](https://pastagi.com) - AI engineering blog with honest audits: GPU market math, serving-cost teardowns, and benchmark skepticism for builders.
 
 Podcasts
 --------
@@ -30,6 +32,7 @@ Newsletters
 * [The Batch](https://read.deeplearning.ai/the-batch/) Andrew Ng's weekly AI newsletter for engineers, executives, and enthusiasts including updates on recent AI research developments.
 * [BuzzRobot AI Newsletter](https://buzzrobot.substack.com/). Exclusive talks by top researchers on cutting-edge artificial intelligence papers.
 * [Air Around AI](https://airaroundai.substack.com/). Air Around AI is a weekly newsletter of the top news, best tutorials, product launches and super tips on AI, for leaders and changemakers.
+* [The AI Engineer](https://theaiengineer.substack.com). Weekly deep dives on production AI for AI/ML engineers: agents, inference, GPUs, retrieval and evals.
 
 Practice Questions
 -----------
